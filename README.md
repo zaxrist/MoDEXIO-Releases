@@ -1,7 +1,7 @@
 ﻿# MoDEXIO Studio
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zaxrist/MoDEXIO/main/MoDexio/Assets/Brand/Wordmark-Light.png" alt="MoDEXIO Studio" width="300">
+  <img src="https://zaxrist.github.io/MoDEXIO-Releases/images/modexio-wordmark.png" alt="MoDEXIO Studio" width="300">
 </p>
 
 <p align="center">
