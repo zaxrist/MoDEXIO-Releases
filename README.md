@@ -107,4 +107,4 @@ MoDEXIO checks stable releases from this repository through Velopack. Choose **S
 
 ---
 
-<p align="center"><sub>MoDEXIO Studio · Local-first engineering workspace for Windows</sub></p>
+<p align="center"><sub>MoDEXIO Studio · Local-first engineering workspace for Windows · Created by <a href="https://github.com/zaxrist">Zackris</a></sub></p>
