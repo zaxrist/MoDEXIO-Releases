@@ -1,6 +1,5 @@
 # MoDEXIO-Releases
 Release of MoDEXIO Software
-# MoDexio
 
 ## Engineering Project and Document-Control System
 
