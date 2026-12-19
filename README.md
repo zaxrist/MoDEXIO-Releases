@@ -1,96 +1,110 @@
-# MoDEXIO-Releases
-Release of MoDEXIO Software
+﻿# MoDEXIO Studio
 
-## Engineering Project and Document-Control System
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zaxrist/MoDEXIO/main/MoDexio/Assets/Brand/Wordmark-Light.png" alt="MoDEXIO Studio" width="300">
+</p>
 
-MoDexio is a Windows desktop application designed to help manufacturing engineers organize projects, engineering documents, CAD files, fixtures, jigs, tooling, product structures, quality reports, and manufacturing information.
+<p align="center">
+  <strong>Engineering work, in order.</strong><br>
+  A local-first workspace for connected engineering projects, parts, documents, revisions, and production planning on Windows.
+</p>
 
-It brings project data into one searchable workspace so you can quickly understand what a project is, which files belong to it, what revision is current, and what work is still unfinished.
+<p align="center">
+  <a href="https://github.com/zaxrist/MoDEXIO-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/zaxrist/MoDEXIO-Releases?label=latest%20release&color=E31837"></a>
+  <a href="https://github.com/zaxrist/MoDEXIO-Releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/zaxrist/MoDEXIO-Releases/total?label=downloads&color=232C38"></a>
+  <img alt="Windows x64" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-3978C5">
+  <img alt="Local-first" src="https://img.shields.io/badge/data-local--first-27856A">
+</p>
 
-## Download MoDexio
+<p align="center">
+  <a href="https://github.com/zaxrist/MoDEXIO-Releases/releases/latest/download/MoDEXIO.Studio-win-Setup.exe"><strong>Download the Windows installer</strong></a>
+  ·
+  <a href="https://github.com/zaxrist/MoDEXIO-Releases/releases/latest">View all releases</a>
+  ·
+  <a href="https://zaxrist.github.io/MoDEXIO-Releases/">Open the product website</a>
+</p>
 
-### Latest Stable Release
+## Overview
 
-[Download the latest stable version](../../releases/latest)
+MoDEXIO Studio helps engineering teams keep project context and technical records together. Use one workspace to organize RPM projects, product records, parts, assemblies, fixtures, manufacturing documents, and controlled revisions.
 
-The latest release contains the installer and the files required to update MoDexio.
+The application is designed for local work. It stores its SQLite database and application data on the PC, with managed files in a configurable work folder. Documents can be **Imported** as managed copies or **Linked** at their existing external location. You choose the file handling mode before confirming.
 
-## What MoDexio Helps You Manage
+## Screenshots
 
-- Product-development projects
-- Product images and project identification
-- PowerPoint design documents
-- Excel calculation and measurement reports
-- Word PFMEA documents
-- PDF engineering drawings
-- Siemens NX PRT files
-- STEP files
-- Fixtures, jigs, and tooling
-- OEM and standard parts
-- Product assemblies and BOMs
-- Process-flow and cycle-time information
-- Supplier quotations and purchasing references
-- FAI, CPK, and quality reports
-- SharePoint and external references
-- Revision history and engineering change remarks
+### Project dashboard
 
-## Key Features
+![MoDEXIO Studio dashboard in the light theme](https://zaxrist.github.io/MoDEXIO-Releases/screenshots/dashboard-light.png)
 
-### Visual Project Workspace
+### Document history
 
-Open a project and immediately see:
+![MoDEXIO Studio document history in the light theme](https://zaxrist.github.io/MoDEXIO-Releases/screenshots/documents-light.png)
 
-- Product images
-- Project number and name
-- Current project status
-- Latest document revisions
-- Missing or unfinished documents
-- Fixture and tooling status
-- Manufacturing progress
-- Quality-report status
+<details>
+  <summary>View the dark theme</summary>
 
-### Revision-Controlled Documents
+  ![MoDEXIO Studio dashboard in the dark theme](https://zaxrist.github.io/MoDEXIO-Releases/screenshots/dashboard-dark.png)
+</details>
 
-MoDexio keeps an organized history of engineering documents and their changes.
+## Features
 
-Each document can have:
+- **Project workspace** — Keep an active RPM visible, review project activity, recent documents, milestones, and next actions.
+- **Parts and product structure** — Maintain text part numbers, product relationships, and revision-aware bills of material.
+- **Document control** — Import or link NX, STEP, Office, PDF, image, and other engineering files. Track revisions, checkouts, status changes, and history.
+- **Review workflow** — Move records through configured Draft, In Review, Approved, Released, Obsolete, Superseded, and Archived states with an audit trail.
+- **Fixtures and manufacturing** — Connect fixtures, reusable operations, production lines, capacity estimates, and risk records to engineering work.
+- **Search and recovery** — Search records, detect missing or changed files, archive and restore records, and use database backups and workspace recovery tools.
+- **Project and part images** — Add profile or thumbnail images in record forms. Images stay separate from the document library.
+- **Light and dark themes** — Use the Windows theme or select a fixed appearance.
+- **Tray access** — Keep MoDEXIO in the notification area when closing the window, then reopen it or exit from the tray menu.
+- **Software updates** — Check stable releases from this repository. In-app updates ask before applying and back up the database before restarting.
+- **Exports** — Generate CSV, Excel, PDF, and PowerPoint-ready reports from workspace information.
 
-- A stable document identity
-- Revision number
-- Change description
-- Draft, review, approved, or released status
-- Attachments
-- External references
-- File-integrity information
-- Complete revision history
+## Download and install
 
-### Fixture and Jig Management
+1. Download the [latest Windows x64 setup installer](https://github.com/zaxrist/MoDEXIO-Releases/releases/latest/download/MoDEXIO.Studio-win-Setup.exe).
+2. Run the installer and follow its prompts. The app does not require administrator access for a per-user install.
+3. Start **MoDEXIO Studio** from the Start menu.
+4. Choose a work folder and appearance when the first-run setup opens.
 
-Manage fixture and jig records with:
+The [Releases page](https://github.com/zaxrist/MoDEXIO-Releases/releases) contains installers, portable ZIP packages, release notes, and SHA-256 checksums. The portable ZIP is for manual launch and does not update itself in place.
 
-- Product images and thumbnails
-- NX models
-- PDF drawings
-- STEP files
-- Draft quotation drawings
-- Supplier quotations
-- PR and PO references
-- Manufacturing status
+> Windows may show a publisher or reputation prompt because the current installer is not code-signed. Check the release asset and SHA-256 checksum before installing.
 
-### Reusable Parts
+## Getting started
 
-Store OEM and standard parts once, then reuse them across multiple fixtures and projects.
+1. Create a project and enter its RPM reference and project details.
+2. Add products and parts. Enter part numbers as text to preserve leading zeros.
+3. Add engineering files as Imported or Linked, then map them to a project, part, assembly, or document type.
+4. Use document history to check out, check in, revise, and review engineering files.
+5. Use global search, project activity, and the dashboard to return to current work.
+6. Configure backups and restore options in Settings before moving your workspace or PC.
 
-Each part can contain:
+Read the full [user guide](https://zaxrist.github.io/MoDEXIO-Releases/#guide) for the workflow, file handling, updates, and frequently asked questions.
 
-- Part number
-- Part name
-- Manufacturer
-- Supplier
-- CAD files
-- Datasheets
-- Drawings
-- Revision information
-- Linked projects and fixtures
+## Data, backups, and moving to another PC
 
-### Manufacturing Engineering
+The SQLite database is stored at `%LOCALAPPDATA%\MoDexio\Studio\MoDexio.db`. Managed project files are stored in the configured **Work folder**, which can be somewhere else on disk.
+
+To move to another PC, create a database backup in **Settings → Database & recovery** and copy the managed work folder. Restore the database on the new PC, then reconnect or migrate the work folder through **Settings → Work folder**. Keep the original database and files until the destination has been verified.
+
+## Updates
+
+MoDEXIO checks stable releases from this repository through Velopack. Choose **Settings → Software updates → Check for updates**, or turn on startup checks. Before applying an update, MoDEXIO shows the version, asks for confirmation, backs up the database, downloads the update, and restarts.
+
+## Release information
+
+- Releases and update packages are published on the [MoDEXIO-Releases page](https://github.com/zaxrist/MoDEXIO-Releases/releases).
+- The latest version and release notes are linked from the [latest stable release](https://github.com/zaxrist/MoDEXIO-Releases/releases/latest).
+- SHA-256 checksums are included with release assets.
+- The app is built for Windows x64 as a self-contained .NET WPF application.
+
+## Help and feedback
+
+- Browse the [user guide and FAQ](https://zaxrist.github.io/MoDEXIO-Releases/).
+- Report a problem in [GitHub Issues](https://github.com/zaxrist/MoDEXIO-Releases/issues). Include your MoDEXIO version and steps to reproduce. Please remove confidential project names, CAD, drawings, and supplier data from screenshots or attachments.
+- Visit the [source repository](https://github.com/zaxrist/MoDEXIO) for engineering details.
+
+---
+
+<p align="center"><sub>MoDEXIO Studio · Local-first engineering workspace for Windows</sub></p>
