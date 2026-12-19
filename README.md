@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zaxrist/MoDEXIO-Releases/releases/latest/download/MoDEXIO.Studio-win-Setup.exe"><strong>Download the Windows installer</strong></a>
+  <a href="https://github.com/zaxrist/MoDEXIO-Releases/releases/latest/download/MoDEXIO-Studio-Setup.msi"><strong>Download the guided Windows installer</strong></a>
   ·
   <a href="https://github.com/zaxrist/MoDEXIO-Releases/releases/latest">View all releases</a>
   ·
@@ -62,10 +62,12 @@ The application is designed for local work. It stores its SQLite database and ap
 
 ## Download and install
 
-1. Download the [latest Windows x64 setup installer](https://github.com/zaxrist/MoDEXIO-Releases/releases/latest/download/MoDEXIO.Studio-win-Setup.exe).
-2. Run the installer and follow its prompts. The app does not require administrator access for a per-user install.
+1. Download the [latest Windows x64 guided MSI installer](https://github.com/zaxrist/MoDEXIO-Releases/releases/latest/download/MoDEXIO-Studio-Setup.msi).
+2. Run the MSI and choose per-user installation (no administrator access) or per-machine installation (available to all Windows users and requires administrator access). The installer adds Desktop and Start Menu shortcuts. Windows chooses the standard installation folder for the selected scope.
 3. Start **MoDEXIO Studio** from the Start menu.
 4. Choose a work folder and appearance when the first-run setup opens.
+
+For a one-click install, use the Velopack `*-Setup.exe` asset on the [Releases page](https://github.com/zaxrist/MoDEXIO-Releases/releases). It installs per-user without an interactive location wizard. The guided MSI lets you choose the Windows install scope; choose the separate Work folder on first launch for your engineering files.
 
 The [Releases page](https://github.com/zaxrist/MoDEXIO-Releases/releases) contains installers, portable ZIP packages, release notes, and SHA-256 checksums. The portable ZIP is for manual launch and does not update itself in place.
 
