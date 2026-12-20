@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">MoDEXIO workspace preview</title>
+  <desc id="desc">Illustrated MoDEXIO folder manager workspace with demonstration folders and files.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f6f8fb"/><stop offset="1" stop-color="#edf1f6"/></linearGradient>
+    <linearGradient id="brand" x2="1" y2="1"><stop stop-color="#f22d4b"/><stop offset="1" stop-color="#c8102e"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#283445" flood-opacity=".08"/></filter>
+    <style>
+      text{font-family:Inter,'Segoe UI',Arial,sans-serif;fill:#202731}.muted{fill:#6b7787}.tiny{font-size:12px}.small{font-size:14px}.label{font-size:11px;font-weight:700;letter-spacing:1.1px}.title{font-size:23px;font-weight:650}.card{fill:#fff;stroke:#dfe5ec}.folder{fill:#eef2f7}.folderAccent{fill:#e31837}.tag{fill:#f0f3f7}
+    </style>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="230" height="900" fill="#fff"/>
+  <path d="M229 0v900" stroke="#e0e5ec"/>
+  <rect x="24" y="24" width="36" height="36" rx="11" fill="url(#brand)"/>
+  <text x="33" y="49" font-size="23" font-weight="700" fill="#fff">M</text><text x="71" y="48" font-size="18" font-weight="700">Mo<tspan fill="#e31837">D</tspan>EXIO</text>
+  <text x="25" y="102" class="label muted">WORKSPACE</text>
+  <rect x="14" y="118" width="202" height="44" rx="9" fill="#fcecef"/><circle cx="35" cy="140" r="7" fill="#e31837"/><text x="52" y="145" font-size="14" font-weight="650" fill="#c8102e">Browse folders</text>
+  <text x="25" y="193" class="label muted">MY WORKSPACE</text>
+  <text x="38" y="229" font-size="14">▾  Projects</text><text x="54" y="260" class="small muted">RPM-0248 Housing</text>
+  <text x="38" y="298" font-size="14">▾  Engineering</text><text x="54" y="329" class="small muted">FMEA</text><text x="54" y="358" class="small muted">Drawings</text>
+  <text x="38" y="404" font-size="14">▸  OEM Parts</text><text x="38" y="445" font-size="14">▸  General</text>
+  <rect x="230" y="0" width="1210" height="104" fill="#fff"/><path d="M230 103h1210" stroke="#e0e5ec"/>
+  <rect x="254" y="17" width="770" height="68" rx="11" fill="#fcecef" stroke="#f3d5da"/>
+  <text x="273" y="39" class="label" fill="#c8102e">ACTIVE FOLDER · PROJECT</text><text x="273" y="68" font-size="20" font-weight="650">RPM-0248 Housing Development</text>
+  <rect x="1050" y="31" width="350" height="40" rx="9" fill="#f6f8fb" stroke="#dfe5ec"/><text x="1070" y="56" class="small muted">⌕   Search folders, files, and tags</text>
+  <text x="267" y="151" class="title">Browse folders</text><text x="267" y="177" class="small muted">Projects  /  RPM-0248 Housing Development</text>
+  <rect x="1121" y="128" width="128" height="39" rx="8" fill="#e31837"/><text x="1143" y="153" font-size="13" font-weight="650" fill="#fff">+ New folder</text>
+  <rect x="1260" y="128" width="150" height="39" rx="8" fill="#fff" stroke="#d6dde6"/><text x="1277" y="153" font-size="13" font-weight="600">＋ Add files</text>
+  <text x="268" y="219" class="label muted">FOLDERS</text><text x="268" y="246" class="small muted">6 items · updated today</text>
+  <g filter="url(#shadow)">
+    <g transform="translate(264 270)"><rect width="260" height="180" rx="13" class="card"/><rect x="18" y="17" width="58" height="54" rx="12" class="folder"/><path d="M29 34h13l5 5h19v18H29z" fill="#6d849f"/><text x="19" y="100" font-size="16" font-weight="650">FMEA</text><text x="19" y="124" class="small muted">Risk analysis and actions</text><rect x="19" y="143" width="68" height="23" rx="11" class="tag"/><text x="30" y="159" class="tiny muted">#housing</text><text x="222" y="160" class="tiny muted">12 files</text></g>
+    <g transform="translate(544 270)"><rect width="260" height="180" rx="13" class="card"/><rect x="18" y="17" width="58" height="54" rx="12" class="folder"/><path d="M29 34h13l5 5h19v18H29z" fill="#6d849f"/><text x="19" y="100" font-size="16" font-weight="650">FAI</text><text x="19" y="124" class="small muted">First article inspection</text><rect x="19" y="143" width="62" height="23" rx="11" class="tag"/><text x="30" y="159" class="tiny muted">#quality</text><text x="222" y="160" class="tiny muted">4 files</text></g>
+    <g transform="translate(824 270)"><rect width="260" height="180" rx="13" class="card"/><rect x="18" y="17" width="58" height="54" rx="12" class="folder"/><path d="M29 34h13l5 5h19v18H29z" fill="#6d849f"/><text x="19" y="100" font-size="16" font-weight="650">Drawings</text><text x="19" y="124" class="small muted">Customer and tooling PDFs</text><rect x="19" y="143" width="70" height="23" rx="11" class="tag"/><text x="30" y="159" class="tiny muted">#release</text><text x="222" y="160" class="tiny muted">8 files</text></g>
+    <g transform="translate(1104 270)"><rect width="260" height="180" rx="13" class="card"/><rect x="18" y="17" width="58" height="54" rx="12" class="folder"/><path d="M29 34h13l5 5h19v18H29z" fill="#6d849f"/><text x="19" y="100" font-size="16" font-weight="650">Tooling Proposal</text><text x="19" y="124" class="small muted">Supplier package</text><rect x="19" y="143" width="62" height="23" rx="11" class="tag"/><text x="30" y="159" class="tiny muted">#tooling</text><text x="222" y="160" class="tiny muted">3 files</text></g>
+  </g>
+  <text x="268" y="506" class="label muted">FILES</text>
+  <rect x="264" y="525" width="1100" height="55" rx="9" fill="#fff" stroke="#dfe5ec"/><rect x="283" y="537" width="34" height="34" rx="7" fill="#fcecef"/><text x="292" y="560" font-size="12" font-weight="700" fill="#c8102e">PDF</text><text x="333" y="550" font-size="14" font-weight="600">Housing assembly drawing.pdf</text><text x="333" y="568" class="tiny muted">Assembly drawing · #housing #customer</text><text x="1122" y="559" class="small muted">Modified today, 2:14 PM</text><path d="M1329 543v7m0-7a5 5 0 0 1 10 0v7m-12 0h14v13h-14z" fill="none" stroke="#c27a17" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="264" y="592" width="1100" height="55" rx="9" fill="#fff" stroke="#dfe5ec"/><rect x="283" y="604" width="34" height="34" rx="7" fill="#eef2f7"/><text x="291" y="627" font-size="12" font-weight="700" fill="#54667c">STEP</text><text x="333" y="617" font-size="14" font-weight="600">Mounting bracket.step</text><text x="333" y="635" class="tiny muted">CAD model · #bracket</text><text x="1122" y="626" class="small muted">Modified yesterday, 4:38 PM</text>
+  <rect x="264" y="659" width="1100" height="55" rx="9" fill="#fff" stroke="#dfe5ec"/><rect x="283" y="671" width="34" height="34" rx="7" fill="#eef2f7"/><text x="289" y="694" font-size="12" font-weight="700" fill="#54667c">XLS</text><text x="333" y="684" font-size="14" font-weight="600">Inspection measurements.xlsx</text><text x="333" y="702" class="tiny muted">Quality record · #inspection</text><text x="1122" y="693" class="small muted">Modified Dec 18, 11:06 AM</text>
+  <rect x="258" y="833" width="1140" height="42" rx="10" fill="#fff" stroke="#e1e6ed"/><text x="278" y="859" class="tiny muted">DEMONSTRATION WORKSPACE · Sample folder and file names</text><text x="1190" y="859" class="tiny muted">Local workspace</text>
+</svg>
