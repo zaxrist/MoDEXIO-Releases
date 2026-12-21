@@ -14,11 +14,11 @@ Create workspace folders for projects, OEM parts, general work, FMEA, FAI, drawi
 
 Drag files and folders into MoDEXIO to review them before adding. The review shows destination folders, duplicate names, and what will be imported. Add a numbered copy when a name already exists, or skip it. Folders and files can have descriptions, searchable tags, category icons, and images. Use shortcuts, favorites, global search, archive and restore, and folder locks to organize work safely.
 
-MoDEXIO stores workspace metadata in SQLite and works with local files and links. It supports folder trees, card and details views, quick sidebar groups, date and time preferences, backups, restore, and Velopack updates.
+MoDEXIO stores workspace metadata in SQLite and organizes files in readable Windows folders that mirror the workspace. Rename and move items in the app so their saved paths stay in sync. The file manager includes folder cards, details view, global multi-keyword search, quick sidebar groups, file locks, archive and restore, and drag-and-drop between MoDEXIO and Windows Explorer. Full workspace backups include the database, managed files, folders and images, with scheduled runs and checksum verification.
 
 ## Screenshots
 
-![MoDEXIO workspace](https://zaxrist.github.io/MoDEXIO-Releases/screenshots/workspace-preview.svg)
+<p><strong>Development preview with fictional Atlas 240 sample data. Some controls may differ from the stable release.</strong></p>\n\n<a href="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-workspace.png"><img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-workspace.png" alt="Atlas project workspace and to-do list" width="32%"></a> <a href="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-folders.png"><img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-folders.png" alt="MoDEXIO folder cards" width="32%"></a> <a href="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-search.png"><img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-search.png" alt="MoDEXIO global search in Graphite theme" width="32%"></a>
 
 ## Install
 
