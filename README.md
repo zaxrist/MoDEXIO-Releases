@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://zaxrist.github.io/MoDEXIO-Releases/images/modexio-wordmark.png" alt="MoDEXIO Studio" width="300"></p>
 
-<p align="center"><strong>A local-first workspace folder and file manager for engineering work on Windows.</strong></p>
+<p align="center"><strong>A Windows file manager on steroids for engineering work.</strong><br>Organize local files with searchable tags, custom folders, and project to-dos.</p>
 
 <p align="center"><a href="https://github.com/zaxrist/MoDEXIO-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/zaxrist/MoDEXIO-Releases?label=latest%20release&color=E31837"></a> <img alt="Windows x64" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-3978C5"></p>
 
@@ -18,7 +18,11 @@ MoDEXIO stores workspace metadata in SQLite and organizes files in readable Wind
 
 ## Screenshots
 
-<p><strong>Development preview with fictional Atlas 240 sample data. Some controls may differ from the stable release.</strong></p>\n\n<a href="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-workspace.png"><img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-workspace.png" alt="Atlas project workspace and to-do list" width="32%"></a> <a href="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-folders.png"><img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-folders.png" alt="MoDEXIO folder cards" width="32%"></a> <a href="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-search.png"><img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-search.png" alt="MoDEXIO global search in Graphite theme" width="32%"></a>
+These screenshots show a development build with fictional Atlas 240 sample data. Select any image to open it at full size.
+
+| Workspace and to-dos | Folder cards | Global search |
+| :---: | :---: | :---: |
+| [<img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-workspace.png" alt="Atlas workspace and to-do list" width="260">](https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-workspace.png) | [<img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-folders.png" alt="MoDEXIO folder cards" width="260">](https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-folders.png) | [<img src="https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-search.png" alt="MoDEXIO search in Graphite theme" width="260">](https://zaxrist.github.io/MoDEXIO-Releases/screenshots/atlas-search.png) |
 
 ## Install
 
