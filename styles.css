@@ -3,3 +3,17 @@
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:12px;padding-top:75px}.hero-art{height:350px}.guide-layout{grid-template-columns:1fr;gap:40px}.download-inner{align-items:flex-start;flex-direction:column}.download-actions{grid-template-columns:auto auto}.checksum{text-align:left}.footer-inner{padding:22px 0;flex-wrap:wrap}.footer-inner>p{order:3;width:100%}}
 @media(max-width:600px){.wrap{width:min(100% - 34px,1160px)}.topbar{padding:0 17px;height:64px}.topbar nav{display:none}.brand{font-size:14px}.top-download{padding:8px 11px;font-size:11px}.hero{padding-top:57px}.hero-art{height:285px}.art-window{height:270px}.art-body{height:193px}.art-main{padding:15px}.art-cards div{padding:7px;height:57px}.art-orbit{width:270px;height:270px}.hero-actions{align-items:flex-start;flex-direction:column;gap:16px}.compat{line-height:1.6}.download-actions{width:100%;grid-template-columns:1fr 1fr}.download-actions .button{font-size:11px;padding:12px 9px}.section{padding-top:68px;padding-bottom:68px}.feature-grid{grid-template-columns:1fr}.feature-card{min-height:unset}.guide-section{padding:67px 0}.faq-grid{grid-template-columns:1fr}.closing{padding:65px 0}.closing h2{font-size:34px}.footer-inner{justify-content:flex-start}.footer-inner .brand{width:100%}.footer-inner>div{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+.hero-shot{display:block;min-width:0}
+.hero-shot img,.gallery img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.gallery{border:0;margin:0;padding:0;min-width:0}
+.gallery legend,.gallery figcaption{color:var(--muted);font-size:14px;padding:0 0 14px}
+.gallery input{position:absolute;opacity:0;width:1px;height:1px}
+.gallery label{display:inline-block;padding:8px 13px;margin-bottom:6px;border-radius:9px;color:var(--text);background:var(--surface2);cursor:pointer;font-size:14px;font-weight:600}
+.gallery input:checked+label{background:#cf1837;color:white}
+.gallery input:focus-visible+label{outline:3px solid var(--text);outline-offset:3px}
+.gallery figure{display:none;margin:16px 0 0}
+.gallery img{cursor:zoom-in}
+.gallery figcaption{margin-top:20px}
+#workspace-view:checked~.workspace,#folder-view:checked~.folders,#search-view:checked~.search{display:block}
+@media(max-width:480px){.gallery label{padding:8px;font-size:13px}}
