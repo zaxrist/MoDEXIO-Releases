@@ -1,4 +1,4 @@
-﻿const repository = "zaxrist/MoDEXIO-Releases";
+const repository = "zaxrist/MoDEXIO-Releases";
 const releasePage = `https://github.com/${repository}/releases`;
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -16,11 +16,11 @@ async function loadLatestRelease() {
     if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
     const release = await response.json();
     const assets = release.assets || [];
-    const setup = assets.find(asset => /MoDEXIO-Studio-Setup\.msi$/i.test(asset.name)) || assets.find(asset => /\.msi$/i.test(asset.name));
+    const setup = assets.find(asset => /MoDEXIO-FileManager-Setup\.msi$/i.test(asset.name)) || assets.find(asset => /\.msi$/i.test(asset.name));
     const quickSetup = assets.find(asset => /-Setup\.exe$/i.test(asset.name));
     const zip = assets.find(asset => /win-x64\.zip$/i.test(asset.name));
     const hash = setup ? assets.find(asset => asset.name.toLowerCase() === `${setup.name}.sha256`.toLowerCase()) : null;
-    title.textContent = `MoDEXIO Studio ${release.tag_name.replace(/^v/i, "")}`;
+    title.textContent = `MoDEXIO File Manager ${release.tag_name.replace(/^v/i, "")}`;
     status.textContent = `Stable release · ${new Date(release.published_at).toLocaleDateString()} · Windows x64`;
     if (setup) {
       installer.href = setup.browser_download_url;
@@ -38,7 +38,7 @@ async function loadLatestRelease() {
       checksum.innerHTML = `Installer SHA-256: <code>${hash.name}</code> · <a href="${hash.browser_download_url}">view checksum</a>`;
     } else checksum.textContent = "Verify the release assets and publisher before installing.";
   } catch (error) {
-    title.textContent = "Download MoDEXIO Studio";
+    title.textContent = "Download MoDEXIO File Manager";
     status.textContent = "The latest release could not be loaded right now. Browse all releases to choose a download.";
     installer.href = releasePage;
     installer.classList.remove("disabled");
